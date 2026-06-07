@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Logs
+backend/logs/
+*.log
+
+# Build
+frontend/build/
+
+# Uploads (temp files)
+backend/uploads/*.xlsx
+backend/uploads/*.xls
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
